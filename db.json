@@ -1,0 +1,113 @@
+{
+  "concursos": [
+    {
+      "concurso": "1000",
+      "quantidade_apostadores": "100",
+      "loteria": "federal",
+      "data": "2025-08-30",
+      "hora": "14:00",
+      "dezenas_sorteadas": [
+        "37",
+        "38",
+        "41",
+        "45",
+        "47",
+        "49",
+        "52",
+        "53",
+        "55",
+        "57"
+      ],
+      "milhar_sorteada": "2002"
+    }
+  ],
+  "jogadores": [
+    {
+      "nome": "Nelson Junior",
+      "telefone": "11940337172"
+    },
+    {
+      "nome": "Vanderson Silva",
+      "telefone": "11941980243"
+    },
+    {
+      "nome": "Icaro Silva",
+      "telefone": "11940337173"
+    },
+    {
+      "nome": "Juliana Rocha",
+      "telefone": "11941980241"
+    }
+  ],
+  "apostas": [
+    {
+      "concurso": "1000",
+      "apostadores": [
+        {
+          "jogador": "Nelson Junior",
+          "dezenas": [
+            "1",
+            "5",
+            "7",
+            "9",
+            "10",
+            "11",
+            "13",
+            "16",
+            "19",
+            "20"
+          ],
+          "milhar": "2001"
+        },
+        {
+          "jogador": "Vanderson Silva",
+          "dezenas": [
+            "21",
+            "23",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31",
+            "32",
+            "33",
+            "35"
+          ],
+          "milhar": "2002"
+        },
+        {
+          "jogador": "Icaro Silva",
+          "dezenas": [
+            "37",
+            "38",
+            "41",
+            "45",
+            "47",
+            "49",
+            "52",
+            "53",
+            "55",
+            "57"
+          ],
+          "milhar": "2003"
+        },
+        {
+          "jogador": "Juliana Rocha",
+          "dezenas": [
+            "61",
+            "64",
+            "66",
+            "68",
+            "70",
+            "74",
+            "76",
+            "77",
+            "78",
+            "80"
+          ],
+          "milhar": "2004"
+        }
+      ]
+    }
+  ]
+}
